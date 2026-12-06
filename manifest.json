@@ -1,0 +1,32 @@
+{
+  "name": "VERBUM HUB CUBA",
+  "short_name": "HUB CUBA",
+  "description": "Territorio en tiempo real · offline-first · datos reales. VERBUM Tech Solution.",
+  "lang": "es",
+  "start_url": "./verbum-hub-v22.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0b10",
+  "theme_color": "#0b0b10",
+  "icons": [
+    {
+      "src": "./hub-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./hub-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./hub-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
