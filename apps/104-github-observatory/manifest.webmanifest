@@ -1,0 +1,24 @@
+{
+  "name": "VTS · GitHub Observatory · Aplicación 104",
+  "short_name": "VTS App 104",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "description": "Observatorio VTS de repositorios GitHub, consulta de solo lectura y seguimiento de evidencias.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
